@@ -10,6 +10,7 @@
 		pinctrl-2 = <&fingerprints_eint_default>;
 		pinctrl-3 = <&fingerprints_eint_pulldown>;
 		vfp-supply = <&L4E>;
+		irq-gpios = <&tlmm 105 0>;
 		xiaomi,gpio_irq = <&tlmm 105 0>;
 		status = "okay";
 	};
