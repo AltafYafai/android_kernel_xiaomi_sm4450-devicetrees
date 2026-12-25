@@ -48,15 +48,15 @@
 	ktd3136@36 {
 		compatible = "ktd,ktd3136";
 		reg = <0x36>;
-		ktd,hwen-gpio = <&pm6450_gpios 6 1>;
+		ktd,hwen-gpio = <&pm6450_gpios 6 0>;
 		status = "okay";
 	};
 
 	ocp2131@3e {
 		compatible = "qcom,ocp2131_bias";
 		reg = <0x3e>;
-		lcm-enp-gpio = <&pm7250b_gpios 2 1>;
-		lcm-enn-gpio = <&pm7250b_gpios 4 1>;
+		lcm-enp-gpio = <&pm7250b_gpios 2 0>;
+		lcm-enn-gpio = <&pm7250b_gpios 4 0>;
 		status = "okay";
 	};
 };
