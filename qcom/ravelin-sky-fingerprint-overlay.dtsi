@@ -5,6 +5,8 @@
 		compatible = "goodix,fingerprint";
 		interrupt-parent = <&tlmm>;
 		interrupts = <105 1>;
+		irq-gpios = <&tlmm 105 0>;
+		reset-gpios = <&tlmm 102 0>;
 		fp-gpio-irq = <&tlmm 105 0>;
 		fp-gpio-reset = <&tlmm 102 0>;
 		fp_vdd_vreg-supply = <&L4E>;
@@ -15,6 +17,8 @@
 		compatible = "fpc,fpc1020";
 		interrupt-parent = <&tlmm>;
 		interrupts = <105 0>;
+		irq-gpios = <&tlmm 105 0>;
+		rst-gpios = <&tlmm 102 0>;
 		fpc,gpio_irq = <&tlmm 105 0>;
 		fpc,gpio_rst = <&tlmm 102 0>;
 		fp_vdd_vreg-supply = <&L4E>;
